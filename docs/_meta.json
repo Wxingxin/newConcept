@@ -1,0 +1,31 @@
+[
+  {
+    "text": "Hello world",
+    "link": "/hello/",
+    "activeMatch": "/hello/"
+  },
+  {
+    "text": "New1",
+    "link": "/new1/",
+    "activeMatch": "/new1/"
+  },
+  {
+    "text": "New2",
+    "link": "/new2/",
+    "activeMatch": "/new2/"
+  },
+  {
+    "text": "New3",
+    "link": "/new3/",
+    "activeMatch": "/new3/"
+  },
+  {
+    "text": "New4",
+    "link": "/new4/",
+    "activeMatch": "/new4/"
+  },
+  {
+    "text": "API",
+    "link": "https://rspress.dev/api/index.html"
+  }
+]
